@@ -36,6 +36,7 @@ tests/        pytest
 - Siempre columnas explícitas; prohibido `SELECT *`.
 - Siempre alias con `AS`. Parámetros con `?`, nunca concatenar strings.
 - Partidos sin jugar tienen goles `NULL`: se tratan explícitamente.
+- Consultas de ranking o tablas llevan `ORDER BY` determinista (criterio final por nombre o id).
 - Consulta: máximo 25 líneas.
 
 ## Python
@@ -43,6 +44,7 @@ tests/        pytest
 - Type hints en funciones nuevas.
 - Docstring de una línea en funciones públicas.
 - `pathlib.Path`, no concatenar rutas con strings.
+- El bloque `if __name__ == "__main__":` puede imprimir resultados legibles en consola para prueba manual.
 
 ## Tests
 
